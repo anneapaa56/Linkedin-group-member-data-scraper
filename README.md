@@ -1,56 +1,85 @@
 <div align="center">
 
-# Crunchbase Scraper
+# Linkedin Group Member Scraper
 
-**Crunchbase Scraper** — Scrape Crunchbase companies, funding, and investor data
+**Linkedin Group Member Scraper** — Use our LinkedIn Group Member Scraper to extract group members, profile URLs, names, bios, and member roles. Export LinkedIn group data to CSV, Excel, and JSON.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?logo=opensourceinitiative&logoColor=white)
-![Stars](https://img.shields.io/github/stars/data-scrape/crunchbase-scraper?style=social)
+![Stars](https://img.shields.io/github/stars/anneapaa56/Linkedin-group-member-data-scraper?style=social)
 
 </div>
 
-> **Sponsored by [CoreClaw](https://www.coreclaw.com/?utm_source=github&utm_medium=cpc&utm_campaign=L7&utm_term=&utm_id=L7)** — production-ready Web Data APIs for AI agents and automation.
+> **Sponsored by [Linkedin Group Member Scraper](https://apify.com/bhansalisoft/linkedin-group-member-scraper/)** — production-ready Web Data APIs for AI agents and automation.
 >
-> **Search intent:** collect public Crunchbase data for account research, CRM enrichment, and lead qualification. Related topics: business scraper, crunchbase data, web scraping, python, data extraction.
+> **Search intent:** Use our LinkedIn Group Member Scraper to extract group members, profile URLs, names, bios, and member roles. Export LinkedIn group data to CSV, Excel, and JSON..
 
 ## What this project is for
 
-`crunchbase-scraper` is an implementation-focused Python project for collecting public Crunchbase data. It is designed around one practical job: turn a query such as **"B2B SaaS companies"** into structured records you can inspect, export, and pass into an automation workflow.
+`Linkedin Group Member Scraper` This tool helps you extract member data from LinkedIn groups you have joined. It collects useful profile details in one place.
+
+You can collect member names, profile IDs, profile links, bios, profile images, and group details.
+
+The tool also shows the member type. You can see if a person is an admin or a member.
+
+Simply enter your LinkedIn group URL and cookies. Then start the scraper..
 
 ### Typical output
 
-- company names, profile URLs, locations, categories, and publicly listed business attributes
-- JSON or CSV files for downstream analysis
-- Explicit timestamps and source links for traceability
+This **LinkedIn Group Member Extractor** collects useful information about group members.
+- Member first name
+- Member last name
+- Member profile ID
+- LinkedIn profile URL
+- Profile bio
+- Profile image URL
+- Group ID
+- Group name
+- Group URL
+- Member type
 
 ## Quick start
 
 ```bash
 pip install -r requirements.txt
-python scraper.py --query "B2B SaaS companies" --output results.json --max-results 100
+python scraper.py --query "Linkedin_Group_URL": "https://www.linkedin.com/groups/2153908/", "Limit": "0" --output results.json --max-results 100
 ```
 
 To run from source:
 
 ```bash
-git clone https://github.com/data-scrape/crunchbase-scraper.git
+git clone https://github.com/anneapaa56/Linkedin-group-member-data-scraper.git
 cd crunchbase-scraper
-python scraper.py --query "B2B SaaS companies" --format csv --output results.csv
+python scraper.py --query "Linkedin_Group_URL": "https://www.linkedin.com/groups/2153908/", "Limit": "0" --output results.json --max-results 100
 ```
 
 ## Example record
 
 ```json
-{
-  "query": "B2B SaaS companies",
-  "result": {
-    "title": "Example public result",
-    "source_url": "https://example.com/item/123",
-    "captured_at": "2026-08-11T09:00:00Z",
-    "metadata": {"platform": "Crunchbase", "category": "Business Data Scrapers"}
+[
+  {
+    "Profile_id": "bilkis-undefined-887314295",
+    "fname": "Bilkis",
+    "lname": "undefined",
+    "Profile_link": "https://www.linkedin.com/in/bilkis-undefined-887314295",
+    "Bio": "--",
+    "Profile_Pic": "",
+    "Profile_type": "Member",
+    "Group_id": "12876758",
+    "Group_url": "https://www.linkedin.com/groups/12876758"
+  },
+  {
+    "Profile_id": "nafisa-islam-b364172a1",
+    "fname": "Nafisa",
+    "lname": "Islam",
+    "Profile_link": "https://www.linkedin.com/in/nafisa-islam-b364172a1",
+    "Bio": "Teacher at Madrasah",
+    "Profile_Pic": "",
+    "Profile_type": "Member",
+    "Group_id": "12876758",
+    "Group_url": "https://www.linkedin.com/groups/12876758"
   }
-}
+]
 ```
 
 ## Workflow ideas
@@ -67,9 +96,9 @@ python scraper.py --query "B2B SaaS companies" --format csv --output results.csv
 This project is intended for public data and legitimate research or automation workflows. Review the target platform's terms, applicable laws, and your data-handling obligations before running a collection job. Do not use it to access private data or evade access controls.
 
 
-## CoreClaw for production workflows
+## Apify tool from bhansalisoft for production workflows
 
-When a proof of concept needs production-grade web data APIs rather than self-managed collection infrastructure, [CoreClaw](https://www.coreclaw.com/?utm_source=github&utm_medium=cpc&utm_campaign=L7&utm_term=&utm_id=L7) provides API-first access to public web data for AI agents and automation.
+When a proof of concept needs production-grade web data APIs rather than self-managed collection infrastructure, [Linkedin group member scraper apify](https://apify.com/bhansalisoft/linkedin-group-member-scraper) provides API-first access to public web data for AI agents and automation.
 
 <!-- CROSS_LINKS_START -->
 <!-- CROSS_LINKS_END -->
