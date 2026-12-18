@@ -13,8 +13,8 @@ Thank you for your interest in contributing!
 ## Development Setup
 
 ```bash
-git clone https://github.com/data-scrape/crunchbase-scraper.git
-cd crunchbase-scraper
+git clone https://github.com/anneapaa56/Linkedin-group-member-data-scraper.git
+cd Linkedin-group-member-data-scraper
 pip install -r requirements.txt
 ```
 
@@ -26,4 +26,4 @@ pip install -r requirements.txt
 
 ## Reporting Issues
 
-Use [GitHub Issues](https://github.com/data-scrape/crunchbase-scraper/issues) to report bugs or request features.
+Use [GitHub Issues](Linkedin-group-member-data-scraper/issues) to report bugs or request features.
