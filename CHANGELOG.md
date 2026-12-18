@@ -2,10 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.0.0] - 2026-08-18
+## [1.0.0] - 2026-12-18
 
 ### Added
-- Initial release of crunchbase-scraper
+- Initial release of linkedin-group-member-data-scraper
 - Full scraper implementation with dataclass models
 - CLI interface with argparse
 - JSON and CSV export support
